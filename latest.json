@@ -1,6 +1,6 @@
 {
-  "version": "4.6.1",
-  "url": "https://raw.githubusercontent.com/wesskolen1-sys/juice-client/d8983a6e78b791b5289936774e7f76d3c5c65b76/releases/JuiceClientSetup-4.6.1.exe",
-  "sha256": "32a3ce84f0eb7f7345217afd68b3dc6c6cfe60c5cf93c039ac7a282e5632c81c",
-  "notes": "Fullbright: light blocks no longer change brightness\nClean main menu, press-a-key keybinds, 12 performance mods"
+  "version": "4.6.2",
+  "url": "https://raw.githubusercontent.com/wesskolen1-sys/juice-client/82b57ed5dcda05e4444a531021b6969b22acd133/releases/JuiceClientSetup-4.6.2.exe",
+  "sha256": "4ee86dd858a10c3863f4e1c6f19220147e9439d699bee6b788e7b763bf045791",
+  "notes": "Main menu: Daily Quests panel is now see-through"
 }
